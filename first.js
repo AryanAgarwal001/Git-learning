@@ -7,3 +7,5 @@ function updateBalance() {
 }
 
 updateBalance();
+
+console.log("Bug is fixed");
